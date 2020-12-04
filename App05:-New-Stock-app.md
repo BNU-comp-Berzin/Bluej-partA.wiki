@@ -81,7 +81,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+
+
+The reason the stock manager provides access to the Stock ArrayList is because of this (“private ArrayList<Product> stock;”). This line of code shows that the ArrayList in this instance is a list of products and the fact that stock manager and the Stock arraylist are linked is because the arraylist is flexible. This means that items can be added and removed from the list efficiently because the initial size of the arraylist changes automatically depending on how many items are added or removed. This would be imperative for the Stock manager as there is no maximum or minimum output for stock levels or items which are subject to change.  
+In the real world, an application that manages stock is imperative to a business, especially because of the way you can efficiently add and remove products, with the application also using methods to locate certain products with its unique ID. This is much more efficient than using Microsoft excel or business mathematics because it requires no knowledge of complex equations, all it requires is basic command input, where the commands are listed on the screen and every step closely instructs the user. The steps are also kept at a minimum to avoid confusion, improve efficiency and to remain user friendly.
+
 
 
 
